@@ -21,13 +21,13 @@ It supports several commands that will get explained here:
 
 The back-end relies on a so called **DataStore**.
 Technically spoken, this is a Java interface providing methods to store and access the data needed.
-A reference implementation of this uses MySQL as data grave ([see here](https://github.com/dextreem/DBU-MT-repo/blob/master/code/API/src/main/java/com/dextreem/gms/db/MySQLDataStore.java)) but in general, you can implement it the way you want.
+A reference implementation of this uses MySQL as data grave ([see here](https://github.com/dextreem/GIAP/blob/master/code/API/src/main/java/com/dextreem/gms/db/MySQLDataStore.java)) but in general, you can implement it the way you want.
 
 ## Front-End
 The front-end is a pure html/js/css website, using the provided WebSockets to communicate with the back-end.
 This is a reference implementation, and, as long as you follow the WebSockets protocol, you can build the front-end based on what ever you like, i.e., a full application that is not web-based.
 
 ### How to get a copy and more information
-* Get a build environment: [click](https://github.com/dextreem/DBU-MT-repo/wiki/Build-environment)
-* Setup a server: [click](https://github.com/dextreem/DBU-MT-repo/wiki/Server-Setup)
-* Useful hints: [click](https://github.com/dextreem/DBU-MT-repo/wiki/Useful-hints)
+* Get a build environment: [click](https://github.com/dextreem/GIAP/wiki/Build-environment)
+* Setup a server: [click](https://github.com/dextreem/GIAP/wiki/Server-Setup)
+* Useful hints: [click](https://github.com/dextreem/GIAP/wiki/Useful-hints)
