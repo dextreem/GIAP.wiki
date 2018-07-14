@@ -2,7 +2,7 @@ On this page you will find additional hints and tips
 
 ## MySQL
 Scripts to initialize the database structure can be found [here](https://github.com/dextreem/DBU-MT-repo/tree/master/code/API/src/main/resources/SQL).
-Especially the file `reinit_all_tables.sql` is interesting (**TODO: Mark which tables are essential and which can get removed**).
+Especially the file `reinit_all_tables.sql` is interesting.
 The other scripts do pre-fill the table for testing purpose
 
 ## Testing
