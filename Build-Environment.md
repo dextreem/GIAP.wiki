@@ -12,7 +12,7 @@ Besides the code, the repository also contains settings for IntelliJ and WebStor
 ## Database
 This is only needed, when you want to try out your implementation, but it's highly recommended.
 1. Start MySQL database
-2. Make sure, the database-structure matches the one needed (compare the [hints](https://github.com/dextreem/DBU-MT-repo/wiki/Useful-hints))
+2. Make sure, the database-structure matches the one needed (compare the [hints](https://github.com/dextreem/GIAP/wiki/Useful-hints))
 
 ## API
 1. Run IntelliJ
