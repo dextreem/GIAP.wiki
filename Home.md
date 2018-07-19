@@ -27,6 +27,14 @@ A reference implementation of this uses MySQL as data grave ([see here](https://
 The front-end is a pure html/js/css website, using the provided WebSockets to communicate with the back-end.
 This is a reference implementation, and, as long as you follow the WebSockets protocol, you can build the front-end based on what ever you like, i.e., a full application that is not web-based.
 
+## QuestionnaireAnalyzer
+The questionnaire analyzer is used to - as the name suggests - extract the answers of the single questions of each respective questionnaire: design, big_five, demographics_normal, demographics_design, end_normal, and end_design.
+It is a simple HTML side where you can upload your questionnaires, select the questionnaire type and press "start".
+Results are shown in the window below and can get downloaded as .csv files. "|" is configured to be the column separator.
+
+## TagJudge
+A tool that is used to rate tags created by participants. Please note that there is a special format needed and there is not that much documentation in the code for this certain part of the software (lack of time). Nevertheless, the "help page" as written in the Main file is a good starting point. If there is anything left, please contact me. 
+
 ### How to get a copy and more information
 * Get a build environment: [click](https://github.com/dextreem/GIAP/wiki/Build-environment)
 * Setup a server: [click](https://github.com/dextreem/GIAP/wiki/Server-Setup)
