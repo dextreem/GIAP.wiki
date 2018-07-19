@@ -39,3 +39,4 @@ A tool that is used to rate tags created by participants. Please note that there
 * Get a build environment: [click](https://github.com/dextreem/GIAP/wiki/Build-environment)
 * Setup a server: [click](https://github.com/dextreem/GIAP/wiki/Server-Setup)
 * Useful hints: [click](https://github.com/dextreem/GIAP/wiki/Useful-hints)
+* Where do I find what: [click](https://github.com/dextreem/GIAP/wiki/Where-do-I-find-what%3F)
